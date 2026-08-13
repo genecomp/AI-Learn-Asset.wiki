@@ -27,9 +27,4 @@ Lesson 1:
 春天萬物復甦，正是調養身體的好時機。然而天氣忽冷忽熱，對長輩來說更是考驗。掌握「飲食、衣著、運動」三大要點，就能輕鬆迎接春天，身體愈來愈勇健！
 ```
 
-Lesson 2:
-
-## Download below image
-![Download Image](https://raw.githubusercontent.com/genecomp/AI-Learn-Asset/refs/heads/main/Park_Bo_gum.jpg)
-
 
