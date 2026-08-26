@@ -12,7 +12,21 @@ https://github.com/user-attachments/assets/5836c456-0fab-4fe2-917e-3df202a38396
 ## 敲桌子聲.wav
 [敲桌子聲.wav](https://github.com/user-attachments/files/31475148/default.wav)
 
+## 字幕文字
+```text
+社區服務中最重要的是什麼？
+```
+```text
+是堅持不懈！
 
+```
+## 3. 音訊文字
+```text
+做社區服務，最重要嘅係乜嘢？
+```
+```text
+係堅持！
+```
 
 
 
