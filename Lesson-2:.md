@@ -1,7 +1,20 @@
-Lesson 2:
+# Lesson 2:
 
-## 討論中的情景.mp4
-![Download Image](https://private-user-images.githubusercontent.com/12210602/641613524-72a776ce-1103-4d67-a495-4e334e90c266.mp4?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODc3NTMwNjEsIm5iZiI6MTc4Nzc1Mjc2MSwicGF0aCI6Ii8xMjIxMDYwMi82NDE2MTM1MjQtNzJhNzc2Y2UtMTEwMy00ZDY3LWE0OTUtNGUzMzRlOTBjMjY2Lm1wND9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MjYlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODI2VDEzNTkyMVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWFmNThhYjAzNGY3YzQyODFjZDUzMGU0YTljYTQyOTdlOTdmMTAzZDgwYTdhNzZiYzhhNDk0MDczNjI0MjZjZTkmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT12aWRlbyUyRm1wNCJ9.2eiZzWjBQjjDwq9neBvaw22mcp3R7nUWMkfILEbdfnI)
+## 討論中的情景.mp4 
+https://github.com/user-attachments/assets/5836c456-0fab-4fe2-917e-3df202a38396
+
+## 做社區服務 最重要嘅係乜嘢  (Samuel).mp3
+[做社區服務 最重要嘅係乜嘢  (Samuel).mp3](https://github.com/user-attachments/files/31475031/Samuel.mp3)
+
+## 係堅持(Kerry) .mp3
+[係堅持(Kerry) .mp3](https://github.com/user-attachments/files/31475124/Kerry.mp3)
+
+## 敲桌子聲.wav
+[敲桌子聲.wav](https://github.com/user-attachments/files/31475148/default.wav)
+
+
+
+
 
 
 
