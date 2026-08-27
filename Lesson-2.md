@@ -30,7 +30,7 @@ https://github.com/user-attachments/assets/5836c456-0fab-4fe2-917e-3df202a38396
 
 <img width="541" height="360" alt="CartoonCat" src="https://github.com/user-attachments/assets/fd8ed7bb-5c60-41d1-9ceb-c7c8316358a9" />
 
-## 3. 音訊文字
+## AI 人物 / 虛擬分身
 ```text
 大家好, 我叫杏仁貓. 我喺仁愛堂做義工既.
 ```
