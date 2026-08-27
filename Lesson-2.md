@@ -19,8 +19,9 @@ https://www.pexels.com/zh-TW/
 
 ## 文字轉粵語
 ```text
-[社區服務中最重要的是什麼？](https://www.narakeet.com/languages/cantonese-text-to-speech-yue/)
+https://www.narakeet.com/languages/cantonese-text-to-speech-yue/
 ```
+
 ## 字幕文字 (書面語)
 ```text
 社區服務中最重要的是什麼？
