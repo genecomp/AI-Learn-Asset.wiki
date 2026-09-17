@@ -21,6 +21,10 @@ https://github.com/user-attachments/assets/92fe886d-7c51-46cc-ac7d-0c7111b8be54
 ## 香港地圖
 <img width="204" height="142" alt="香港十八區地圖" src="https://github.com/user-attachments/assets/0442aeeb-cfa5-4f32-ba4e-37bb714b3ff2" />
 
+## 天氣報告
+https://github.com/user-attachments/assets/357d8bbe-2832-46c4-820c-6d68e7e64b41
+
+
 
 
 
